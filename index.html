@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tabel Nilai Kelas XI TJKT 1</title>
+  <style>
+    /* Reset kecil */
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #fff;
+      padding: 24px;
+      color: #222;
+    }
+
+    .table-wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      border: 1px solid #bdbdbd;
+      padding: 18px;
+    }
+
+    .title {
+      text-align: center;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .subtitle {
+      text-align: center;
+      margin-bottom: 16px;
+      font-size: 13px;
+      color: #444;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    /* header styles */
+    th, td {
+      border: 1px solid #9e9e9e;
+      padding: 8px 10px;
+      vertical-align: middle;
+    }
+
+    thead th {
+      background: #f5f5f5;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* Make No and Nama columns narrow/wider */
+    th.no, td.no { width: 48px; text-align: center; }
+    th.nama, td.nama { width: 220px; text-align: left; padding-left: 12px; }
+    th.kelas, td.kelas { width: 140px; text-align: center; }
+
+    /* Subheaders center */
+    .subcol { text-align: center; }
+
+    /* Make first column text slightly muted */
+    td.nama { color: #111; }
+
+    /* small responsive tweak */
+    @media (max-width: 640px) {
+      .table-wrap { padding: 10px; }
+      table { font-size: 12px; }
+      th.nama, td.nama { width: 140px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="table-wrap">
+    <div class="title">TABEL NILAI KELAS XI TJKT 1</div>
+   
+    <table aria-label="Tabel nilai kelas">
+      <thead>
+        <tr>
+          <th class="no" rowspan="2">No</th>
+          <th class="nama" rowspan="2">NAMA</th>
+          <th class="kelas" rowspan="2">KELAS</th>
+          <th colspan="2">NILAI ADAPTIF</th>
+          <th colspan="3">NILAI PRODUKTIF</th>
+        </tr>
+        <tr>
+          <th class="subcol">PKN</th>
+          <th class="subcol">MATE</th>
+          <th class="subcol">HTML</th>
+          <th class="subcol">CSS</th>
+          <th class="subcol">JS</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td class="no">1</td>
+          <td class="nama">Maulia Shifa</td>
+          <td class="kelas">XI TJKT 1</td>
+          <td class="subcol">80</td>
+          <td class="subcol">50</td>
+          <td class="subcol">95</td>
+          <td class="subcol">90</td>
+          <td class="subcol">89</td>
+        </tr>
+
+        <tr>
+          <td class="no">2</td>
+          <td class="nama">Fitriana Anis</td>
+          <td class="kelas">XI TJKT 1</td>
+          <td class="subcol">90</td>
+          <td class="subcol">89</td>
+          <td class="subcol">80</td>
+          <td class="subcol">50</td>
+          <td class="subcol">95</td>
+        </tr>
+
+        <tr>
+          <td class="no">3</td>
+          <td class="nama">Daniela Deswita</td>
+          <td class="kelas">XI TJKT 1</td>
+          <td class="subcol">89</td>
+          <td class="subcol">80</td>
+          <td class="subcol">50</td>
+          <td class="subcol">95</td>
+          <td class="subcol">90</td>
+        </tr>
+
+        <tr>
+          <td class="no">4</td>
+          <td class="nama">Mira Indriana</td>
+          <td class="kelas">XI TJKT 1</td>
+          <td class="subcol">80</td>
+          <td class="subcol">50</td>
+          <td class="subcol">95</td>
+          <td class="subcol">90</td>
+          <td class="subcol">89</td>
+        </tr>
+
+
+        <tr>
+          <td class="no">5</td>
+          <td class="nama">Ikfina Baroro</td>
+          <td class="kelas">XI TJKT 1</td>
+          <td class="subcol">50</td>
+          <td class="subcol">95</td>
+          <td class="subcol">90</td>
+          <td class="subcol">89</td>
+          <td class="subcol">80</td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>
